@@ -1,0 +1,9 @@
+services:
+  postgres:
+    image: 'postgres:17-alpine'
+    environment:
+      - 'POSTGRES_DB=orders'
+      - 'POSTGRES_USER=orders'
+      - 'POSTGRES_PASSWORD=local-dev-only'
+    ports:
+      - '5432'
